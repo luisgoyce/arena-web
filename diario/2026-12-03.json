@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T00:10:14Z",
+ "regime": {
+  "btc_price": 59057.12,
+  "btc_vs_ema200": -0.1985,
+  "label": "bajista",
+  "vol_30d": 0.4536,
+  "note": "BTC está 19,8 % por debajo de su media exponencial de 200 días: tendencia de fondo a la baja. Volatilidad de los últimos 30 días: 45 % anualizada."
+ },
+ "patterns_active": [],
+ "library": {
+  "n_tested": 5714,
+  "n_valid": 0,
+  "n_candidates": 0,
+  "updated_at": "2026-12-03T00:10:14Z"
+ },
+ "live": {
+  "run_id": 6,
+  "btc_ret": -0.00901,
+  "top_groups": [
+   {
+    "key": "control:index_equal",
+    "ret_median": 0.01161,
+    "beat_btc": 1.0
+   },
+   {
+    "key": "rotation:fade_pumps",
+    "ret_median": 0.00021,
+    "beat_btc": 0.5971
+   },
+   {
+    "key": "gridvol:grid",
+    "ret_median": 1e-05,
+    "beat_btc": 0.8568
+   },
+   {
+    "key": "neutral:funding_carry",
+    "ret_median": 0.0,
+    "beat_btc": 0.966
+   },
+   {
+    "key": "neutral:pairs_ratio",
+    "ret_median": 0.0,
+    "beat_btc": 0.9684
+   }
+  ]
+ },
+ "disclaimer": "Investigación histórica con datos de Binance, en papel. No es una recomendación de inversión: un patrón que se cumplió en el pasado puede dejar de cumplirse, y los resultados no incluyen impuestos ni todos los costos reales."
+}
