@@ -1,0 +1,1 @@
+[{"id":29405,"ts":1794686400000,"agent_id":"short_only-7b21645d","agent_name":"Magdalena la Cortista","symbol":"perp:AVAX","side":"sell","qty":1349.67892589,"price":7.4091695500000005,"notional":10000.0,"fee":4.5,"kind":"signal","realized_pnl":null,"reason":"EMA50 bajo EMA200: corto en AVAX"}]
